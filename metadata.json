@@ -1,0 +1,6 @@
+{
+  "name": "INOVA - Sistema Autenticado",
+  "description": "Frontend completo em Next.js para o sistema INOVA, voltado para intermediação de estágio e jovem aprendiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
